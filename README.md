@@ -23,7 +23,7 @@ ABI. Image I/O uses an NVIDIA GPU and requires the CUDA-compatible driver
 specified by the installed [pixtreme](https://pypi.org/project/pixtreme/) release.
 
 The only direct runtime dependencies are `pixtreme>=3.15.2` and
-`pixtreme-transport>=0.84.0`. Python installation resolves these packages and
+`pixtreme-transport>=0.86.0`. Python installation resolves these packages and
 their own dependencies. Image formats are those supported by the installed
 pixtreme Readers and Writers, selected by the filename extension.
 
