@@ -22,7 +22,7 @@ versions are standard CPython 3.12 and 3.13; wheels use the CPython 3.12 stable
 ABI. Image I/O uses an NVIDIA GPU and requires the CUDA-compatible driver
 specified by the installed [pixtreme](https://pypi.org/project/pixtreme/) release.
 
-The only direct runtime dependencies are `pixtreme>=3.16.4` and
+The only direct runtime dependencies are `pixtreme>=3.16.5` and
 `pixtreme-transport>=0.87.1`. Python installation resolves these packages and
 their own dependencies. Image formats are those supported by the installed
 pixtreme Readers and Writers, selected by the filename extension.
